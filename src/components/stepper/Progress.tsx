@@ -1,12 +1,10 @@
+import type { StepperStyleTypes } from "../../types/stepper";
+
 export default function Progress({
   step,
   isActive,
   totalSteps,
-}: Readonly<{
-  step: number;
-  isActive: boolean;
-  totalSteps: number;
-}>) {
+}: Readonly<StepperStyleTypes>) {
   const progress = Math.floor((step / (totalSteps - 1)) * 100);
   return (
     <div

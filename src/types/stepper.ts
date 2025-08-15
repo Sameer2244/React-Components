@@ -6,3 +6,9 @@ export interface StepperProps {
   orientation?: "vertical" | "horizontal";
   width?: number | "auto";
 }
+
+export type StepperStyleTypes = {
+  step: number;
+  isActive: boolean;
+  totalSteps: number;
+};

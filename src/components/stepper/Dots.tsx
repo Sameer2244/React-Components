@@ -1,8 +1,8 @@
+import type { StepperStyleTypes } from "../../types/stepper";
+
 export default function Dots({
   isActive,
-}: Readonly<{
-  isActive: boolean;
-}>) {
+}: Readonly<Omit<StepperStyleTypes, "step" | "totalSteps">>) {
   return (
     <div
       className={`rounded-full ${
